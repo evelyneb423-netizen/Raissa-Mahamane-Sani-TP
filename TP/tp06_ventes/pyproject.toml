@@ -1,0 +1,7 @@
+[project]
+name = "tp06-ventes"
+version = "0.1.0"
+description = "TP 6 - Analyse des ventes de la semaine"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = []

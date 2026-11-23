@@ -1,0 +1,7 @@
+[project]
+name = "tp02-ticket"
+version = "0.1.0"
+description = "TP 2 - Ticket de caisse"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = []
